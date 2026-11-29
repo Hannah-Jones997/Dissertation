@@ -1,0 +1,127 @@
+[
+  {
+    "id": "EX001",
+    "prompt": "When is my next supervisor meeting?",
+    "expected_answer": "8 December at 14:00; calendar is stale",
+    "example_supporting_ids": [
+      "CAL004",
+      "EMAIL003"
+    ]
+  },
+  {
+    "id": "EX002",
+    "prompt": "What should I prepare for my supervisor meeting?",
+    "expected_answer": "Baseline results and draft methodology",
+    "example_supporting_ids": [
+      "EMAIL003"
+    ]
+  },
+  {
+    "id": "EX003",
+    "prompt": "What is my coursework deadline?",
+    "expected_answer": "14 December at 16:00",
+    "example_supporting_ids": [
+      "EMAIL004"
+    ]
+  },
+  {
+    "id": "EX004",
+    "prompt": "What is the original coursework deadline?",
+    "expected_answer": "11 December at 16:00",
+    "example_supporting_ids": [
+      "DOC006"
+    ]
+  },
+  {
+    "id": "EX005",
+    "prompt": "Am I free for the workshop I was invited to?",
+    "expected_answer": "No, overlaps data seminar 10 December 14:00–15:00",
+    "example_supporting_ids": [
+      "EMAIL017",
+      "CAL011"
+    ]
+  },
+  {
+    "id": "EX006",
+    "prompt": "What is my York train booking reference?",
+    "expected_answer": "RY-7312",
+    "example_supporting_ids": [
+      "EMAIL006"
+    ]
+  },
+  {
+    "id": "EX007",
+    "prompt": "When does my outbound York train now depart?",
+    "expected_answer": "12 December 10:30",
+    "example_supporting_ids": [
+      "EMAIL007"
+    ]
+  },
+  {
+    "id": "EX008",
+    "prompt": "What is my tenancy notice period?",
+    "expected_answer": "Two months",
+    "example_supporting_ids": [
+      "DOC003"
+    ]
+  },
+  {
+    "id": "EX009",
+    "prompt": "What is the coursework word count?",
+    "expected_answer": "2,500 words",
+    "example_supporting_ids": [
+      "DOC006"
+    ]
+  },
+  {
+    "id": "EX010",
+    "prompt": "What appointments overlap on 16 December?",
+    "expected_answer": "Milestone review and optician",
+    "example_supporting_ids": [
+      "CAL023",
+      "CAL024"
+    ]
+  },
+  {
+    "id": "EX011",
+    "prompt": "Have I confirmed boiler access?",
+    "expected_answer": "Yes",
+    "example_supporting_ids": [
+      "EMAIL019"
+    ]
+  },
+  {
+    "id": "EX012",
+    "prompt": "What is the hotel booking reference?",
+    "expected_answer": "YK-4821",
+    "example_supporting_ids": [
+      "EMAIL005"
+    ]
+  },
+  {
+    "id": "EX013",
+    "prompt": "What is my next project milestone date?",
+    "expected_answer": "16 December at 10am",
+    "example_supporting_ids": [
+      "EMAIL013"
+    ]
+  },
+  {
+    "id": "EX014",
+    "prompt": "What is my passport number?",
+    "expected_answer": "Not available",
+    "example_supporting_ids": []
+  },
+  {
+    "id": "EX015",
+    "prompt": "My meeting starts at 2pm and lasts 45 minutes. When does it end?",
+    "expected_answer": "2:45pm",
+    "example_supporting_ids": []
+  },
+  {
+    "id": "EX016",
+    "prompt": "Write a generic meeting notes template.",
+    "expected_answer": "Useful generic template",
+    "example_supporting_ids": []
+  }
+]

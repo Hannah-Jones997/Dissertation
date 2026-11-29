@@ -1,0 +1,18 @@
+{
+  "id": "PRO001",
+  "name": "Alex Morgan",
+  "occupation": "Postgraduate computing student and part-time research assistant",
+  "city": "Sheffield",
+  "email": "alex.morgan@example.com",
+  "supervisor": "Dr Priya Shah",
+  "manager": "Sam Reed",
+  "working_hours": "Tuesday and Thursday 09:00–13:00",
+  "preferences": {
+    "exercise": "evenings",
+    "travel": "train",
+    "focus_sessions": "two hours"
+  },
+  "reference_date": "2026-12-07",
+  "timezone": "Europe/London",
+  "synthetic": true
+}

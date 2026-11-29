@@ -1,0 +1,92 @@
+[
+  {
+    "id": "DOC001",
+    "title": "Dissertation requirements",
+    "date": "2026-12-04",
+    "text": "Report: 8,000 words. Include literature review, methodology, results, discussion and limitations."
+  },
+  {
+    "id": "DOC002",
+    "title": "Project proposal",
+    "date": "2026-12-04",
+    "text": "Investigate selective personal information retrieval using evidence sufficiency and cost-aware decisions."
+  },
+  {
+    "id": "DOC003",
+    "title": "Tenancy agreement",
+    "date": "2026-12-04",
+    "text": "Rent £650 monthly. Tenant notice period: two months."
+  },
+  {
+    "id": "DOC004",
+    "title": "Employment contract",
+    "date": "2026-12-04",
+    "text": "Research assistant duties: dataset validation, documentation and weekly summaries."
+  },
+  {
+    "id": "DOC005",
+    "title": "Project plan",
+    "date": "2026-12-04",
+    "text": "Alex owns dataset validation, baseline evaluation and export bug investigation. Original prototype milestone: 14 December."
+  },
+  {
+    "id": "DOC006",
+    "title": "Coursework specification",
+    "date": "2026-12-04",
+    "text": "Data analysis report: 2,500 words. Original deadline 11 December at 16:00."
+  },
+  {
+    "id": "DOC007",
+    "title": "Previous performance review",
+    "date": "2026-12-04",
+    "text": "Strengths: thorough validation. Improvements: documentation and early communication of blockers."
+  },
+  {
+    "id": "DOC008",
+    "title": "Travel insurance policy",
+    "date": "2026-12-04",
+    "text": "Cancellation covered for specified illness or disruption; excess £50. Voluntary cancellation excluded."
+  },
+  {
+    "id": "DOC009",
+    "title": "Meeting notes — 4 December",
+    "date": "2026-12-04",
+    "text": "Alex to prepare baseline results, draft methodology and investigate export bug. Priya to review methodology."
+  },
+  {
+    "id": "DOC010",
+    "title": "Application guidelines",
+    "date": "2026-12-04",
+    "text": "Submit CV, cover letter and transcript."
+  },
+  {
+    "id": "DOC011",
+    "title": "Software engineer job description",
+    "date": "2026-12-04",
+    "text": "Python, testing, problem solving and teamwork. Interview assesses technical reasoning and project experience."
+  },
+  {
+    "id": "DOC012",
+    "title": "Dataset validation notes",
+    "date": "2026-12-04",
+    "text": "Initial checks completed. Duplicate removal pending. 12 duplicate records identified."
+  },
+  {
+    "id": "DOC013",
+    "title": "Baseline results",
+    "date": "2026-12-04",
+    "text": "Pilot: 10 prompts; 7 satisfactory answers; 3 missing-information failures. Mean latency 31 seconds."
+  },
+  {
+    "id": "DOC014",
+    "title": "Travel itinerary",
+    "date": "2026-12-04",
+    "text": "York: 12–13 December, hotel check-in 15:00. Original outbound train 10:00."
+  },
+  {
+    "id": "DOC015",
+    "title": "Project testing checklist",
+    "date": "2026-12-04",
+    "text": "Record model version, latency, token counts, expected answers and observed failures."
+  }
+]

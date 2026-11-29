@@ -1,0 +1,322 @@
+[
+  {
+    "id": "CAL001",
+    "title": "Project stand-up",
+    "start": "2026-12-07T09:00:00",
+    "end": "2026-12-07T09:30:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL002",
+    "title": "Coursework workshop",
+    "start": "2026-12-07T11:00:00",
+    "end": "2026-12-07T12:00:00",
+    "location": "Room 4",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL003",
+    "title": "Climbing",
+    "start": "2026-12-07T18:00:00",
+    "end": "2026-12-07T19:00:00",
+    "location": "Climbing centre",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL004",
+    "title": "Supervisor meeting",
+    "start": "2026-12-08T10:00:00",
+    "end": "2026-12-08T10:30:00",
+    "location": "Room 312",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL005",
+    "title": "Research assistant shift",
+    "start": "2026-12-08T09:00:00",
+    "end": "2026-12-08T13:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL006",
+    "title": "Grocery shopping",
+    "start": "2026-12-08T17:00:00",
+    "end": "2026-12-08T18:00:00",
+    "location": "City centre",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL007",
+    "title": "Dentist appointment",
+    "start": "2026-12-09T09:00:00",
+    "end": "2026-12-09T09:45:00",
+    "location": "West Street Dental",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL008",
+    "title": "Project meeting",
+    "start": "2026-12-09T11:00:00",
+    "end": "2026-12-09T12:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL009",
+    "title": "Library study",
+    "start": "2026-12-09T15:00:00",
+    "end": "2026-12-09T16:00:00",
+    "location": "Library",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL010",
+    "title": "Research assistant shift",
+    "start": "2026-12-10T09:00:00",
+    "end": "2026-12-10T13:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL011",
+    "title": "Data seminar",
+    "start": "2026-12-10T14:00:00",
+    "end": "2026-12-10T15:00:00",
+    "location": "Room 5",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL012",
+    "title": "Dinner with Jamie",
+    "start": "2026-12-10T18:00:00",
+    "end": "2026-12-10T19:00:00",
+    "location": "Home",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL013",
+    "title": "Team review",
+    "start": "2026-12-11T09:00:00",
+    "end": "2026-12-11T10:00:00",
+    "location": "Online",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL014",
+    "title": "Coursework submission session",
+    "start": "2026-12-11T13:00:00",
+    "end": "2026-12-11T14:00:00",
+    "location": "Library",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL015",
+    "title": "Gym",
+    "start": "2026-12-11T17:00:00",
+    "end": "2026-12-11T18:00:00",
+    "location": "Sports centre",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL016",
+    "title": "Train to York",
+    "start": "2026-12-12T10:00:00",
+    "end": "2026-12-12T11:00:00",
+    "location": "Sheffield station",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL017",
+    "title": "Hotel check-in",
+    "start": "2026-12-12T15:00:00",
+    "end": "2026-12-12T16:00:00",
+    "location": "York",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL018",
+    "title": "Train to Sheffield",
+    "start": "2026-12-13T16:00:00",
+    "end": "2026-12-13T17:00:00",
+    "location": "York station",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL019",
+    "title": "Project stand-up",
+    "start": "2026-12-14T09:00:00",
+    "end": "2026-12-14T09:30:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL020",
+    "title": "Dissertation writing",
+    "start": "2026-12-14T11:00:00",
+    "end": "2026-12-14T12:00:00",
+    "location": "Library",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL021",
+    "title": "Research assistant shift",
+    "start": "2026-12-15T09:00:00",
+    "end": "2026-12-15T13:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL022",
+    "title": "Job interview",
+    "start": "2026-12-15T14:00:00",
+    "end": "2026-12-15T15:00:00",
+    "location": "Online",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL023",
+    "title": "Project milestone review",
+    "start": "2026-12-16T10:00:00",
+    "end": "2026-12-16T11:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL024",
+    "title": "Optician appointment",
+    "start": "2026-12-16T10:30:00",
+    "end": "2026-12-16T11:30:00",
+    "location": "City centre",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL025",
+    "title": "Research assistant shift",
+    "start": "2026-12-17T09:00:00",
+    "end": "2026-12-17T13:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL026",
+    "title": "Performance review",
+    "start": "2026-12-17T14:00:00",
+    "end": "2026-12-17T15:00:00",
+    "location": "Office",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL027",
+    "title": "Coursework feedback",
+    "start": "2026-12-18T10:00:00",
+    "end": "2026-12-18T11:00:00",
+    "location": "Room 4",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL028",
+    "title": "Team retrospective",
+    "start": "2026-12-18T15:00:00",
+    "end": "2026-12-18T16:00:00",
+    "location": "Online",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL029",
+    "title": "Lunch with family",
+    "start": "2026-12-19T11:00:00",
+    "end": "2026-12-19T12:00:00",
+    "location": "Home",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL030",
+    "title": "Meal preparation",
+    "start": "2026-12-20T18:00:00",
+    "end": "2026-12-20T19:00:00",
+    "location": "Home",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL031",
+    "title": "Project stand-up",
+    "start": "2026-12-21T09:00:00",
+    "end": "2026-12-21T09:30:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL032",
+    "title": "Library study",
+    "start": "2026-12-21T13:00:00",
+    "end": "2026-12-21T14:00:00",
+    "location": "Library",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL033",
+    "title": "Research assistant shift",
+    "start": "2026-12-22T09:00:00",
+    "end": "2026-12-22T13:00:00",
+    "location": "Lab 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL034",
+    "title": "Supervisor meeting",
+    "start": "2026-12-22T15:00:00",
+    "end": "2026-12-22T15:30:00",
+    "location": "Room 312",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL035",
+    "title": "Travel packing",
+    "start": "2026-12-23T11:00:00",
+    "end": "2026-12-23T12:00:00",
+    "location": "Home",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL036",
+    "title": "Train to Leeds",
+    "start": "2026-12-24T10:00:00",
+    "end": "2026-12-24T11:00:00",
+    "location": "Sheffield station",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL037",
+    "title": "Family lunch",
+    "start": "2026-12-25T12:00:00",
+    "end": "2026-12-25T14:00:00",
+    "location": "Leeds",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL038",
+    "title": "Walk with family",
+    "start": "2026-12-26T14:00:00",
+    "end": "2026-12-26T15:00:00",
+    "location": "Leeds",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL039",
+    "title": "Train to Sheffield",
+    "start": "2026-12-27T16:00:00",
+    "end": "2026-12-27T17:00:00",
+    "location": "Leeds station",
+    "status": "confirmed"
+  },
+  {
+    "id": "CAL040",
+    "title": "Budget review",
+    "start": "2026-12-28T10:00:00",
+    "end": "2026-12-28T11:00:00",
+    "location": "Home",
+    "status": "confirmed"
+  }
+]

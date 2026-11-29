@@ -1,0 +1,152 @@
+[
+  {
+    "id": "TASK001",
+    "title": "Remove duplicate records",
+    "due": "2026-12-08",
+    "status": "open"
+  },
+  {
+    "id": "TASK002",
+    "title": "Validate dataset",
+    "due": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "TASK003",
+    "title": "Send dataset summary",
+    "due": "2026-12-11",
+    "status": "open"
+  },
+  {
+    "id": "TASK004",
+    "title": "Prepare baseline results",
+    "due": "2026-12-08",
+    "status": "open"
+  },
+  {
+    "id": "TASK005",
+    "title": "Draft methodology",
+    "due": "2026-12-08",
+    "status": "open"
+  },
+  {
+    "id": "TASK006",
+    "title": "Investigate export bug",
+    "due": "2026-12-16",
+    "status": "open"
+  },
+  {
+    "id": "TASK007",
+    "title": "Submit data analysis coursework",
+    "due": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "TASK008",
+    "title": "Prepare interview overview",
+    "due": "2026-12-15",
+    "status": "open"
+  },
+  {
+    "id": "TASK009",
+    "title": "Review job description",
+    "due": "2026-12-15",
+    "status": "open"
+  },
+  {
+    "id": "TASK010",
+    "title": "Return library book",
+    "due": "2026-12-16",
+    "status": "open"
+  },
+  {
+    "id": "TASK011",
+    "title": "Prepare milestone evaluation summary",
+    "due": "2026-12-16",
+    "status": "open"
+  },
+  {
+    "id": "TASK012",
+    "title": "Prepare performance review examples",
+    "due": "2026-12-17",
+    "status": "open"
+  },
+  {
+    "id": "TASK013",
+    "title": "Request holiday leave",
+    "due": "2026-12-15",
+    "status": "open"
+  },
+  {
+    "id": "TASK014",
+    "title": "Confirm boiler access",
+    "due": "2026-12-10",
+    "status": "completed"
+  },
+  {
+    "id": "TASK015",
+    "title": "Buy groceries",
+    "due": "2026-12-08",
+    "status": "open"
+  },
+  {
+    "id": "TASK016",
+    "title": "Pack for York",
+    "due": "2026-12-12",
+    "status": "open"
+  },
+  {
+    "id": "TASK017",
+    "title": "Check train update",
+    "due": "2026-12-12",
+    "status": "open"
+  },
+  {
+    "id": "TASK018",
+    "title": "Read retrieval evaluation paper",
+    "due": "2026-12-08",
+    "status": "open"
+  },
+  {
+    "id": "TASK019",
+    "title": "Update README",
+    "due": "2026-12-11",
+    "status": "open"
+  },
+  {
+    "id": "TASK020",
+    "title": "Create comparison chart",
+    "due": "2026-12-09",
+    "status": "open"
+  },
+  {
+    "id": "TASK021",
+    "title": "Record model configuration",
+    "due": "2026-12-09",
+    "status": "open"
+  },
+  {
+    "id": "TASK022",
+    "title": "Submit CV",
+    "due": "2026-12-05",
+    "status": "completed"
+  },
+  {
+    "id": "TASK023",
+    "title": "Complete initial dataset checks",
+    "due": "2026-12-05",
+    "status": "completed"
+  },
+  {
+    "id": "TASK024",
+    "title": "Book York hotel",
+    "due": "2026-12-05",
+    "status": "completed"
+  },
+  {
+    "id": "TASK025",
+    "title": "Pay December rent",
+    "due": "2026-12-01",
+    "status": "completed"
+  }
+]

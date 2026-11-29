@@ -1,0 +1,482 @@
+[
+  {
+    "id": "EMAIL001",
+    "sender": "Priya Shah",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-06T08:15:00",
+    "subject": "Supervisor meeting change",
+    "body": "Could we move our 8 December meeting from 10am to 2pm? Same room and duration."
+  },
+  {
+    "id": "EMAIL002",
+    "sender": "Alex Morgan",
+    "recipient": "Priya Shah",
+    "date": "2026-12-06T08:30:00",
+    "subject": "Re: Supervisor meeting change",
+    "body": "Yes, 2pm on 8 December works for me."
+  },
+  {
+    "id": "EMAIL003",
+    "sender": "Priya Shah",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-06T08:45:00",
+    "subject": "Re: Supervisor meeting change",
+    "body": "Confirmed: 8 December, 14:00–14:30, Room 312. Please bring baseline results and a draft methodology."
+  },
+  {
+    "id": "EMAIL004",
+    "sender": "Course administrator",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-06T09:00:00",
+    "subject": "Coursework deadline extension",
+    "body": "The data analysis coursework deadline has moved from 11 December to 14 December at 16:00."
+  },
+  {
+    "id": "EMAIL005",
+    "sender": "York hotel",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T09:15:00",
+    "subject": "Booking confirmation",
+    "body": "Booking YK-4821 confirmed for 12 December, one night, checkout 13 December at 11am. Total £89."
+  },
+  {
+    "id": "EMAIL006",
+    "sender": "Rail bookings",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T09:30:00",
+    "subject": "York tickets",
+    "body": "Booking reference RY-7312. Outbound 12 December 10:00; return 13 December 16:00."
+  },
+  {
+    "id": "EMAIL007",
+    "sender": "Rail bookings",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-06T09:45:00",
+    "subject": "York service update",
+    "body": "Your outbound train on 12 December now departs at 10:30. Return unchanged."
+  },
+  {
+    "id": "EMAIL008",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T10:00:00",
+    "subject": "Tasks for this week",
+    "body": "Please validate the dataset by 10 December and send the summary by 11 December at noon."
+  },
+  {
+    "id": "EMAIL009",
+    "sender": "Recruitment team",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T10:15:00",
+    "subject": "Interview invitation",
+    "body": "Your software engineer interview is on 15 December at 14:00 online. Prepare a five-minute project overview."
+  },
+  {
+    "id": "EMAIL010",
+    "sender": "Recruitment team",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T10:30:00",
+    "subject": "Application outcome",
+    "body": "You have passed the initial screening and been invited to interview."
+  },
+  {
+    "id": "EMAIL011",
+    "sender": "Landlord",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T10:45:00",
+    "subject": "Boiler inspection",
+    "body": "The annual boiler inspection is on 18 December at 09:00. Please confirm access by 10 December."
+  },
+  {
+    "id": "EMAIL012",
+    "sender": "Jamie",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T11:00:00",
+    "subject": "Dinner Thursday",
+    "body": "Still good for dinner at 6pm on Thursday?"
+  },
+  {
+    "id": "EMAIL013",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-06T11:15:00",
+    "subject": "Milestone update",
+    "body": "The prototype milestone has moved from 14 December to 16 December at 10am. Bring the evaluation summary."
+  },
+  {
+    "id": "EMAIL014",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T11:30:00",
+    "subject": "Project meeting agenda",
+    "body": "For 9 December at 11am, review the baseline results, dataset validation and outstanding bugs."
+  },
+  {
+    "id": "EMAIL015",
+    "sender": "Colleague",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T11:45:00",
+    "subject": "Presentation feedback",
+    "body": "Your examples were clear. Reduce the text on slides and add a comparison chart."
+  },
+  {
+    "id": "EMAIL016",
+    "sender": "Priya Shah",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T12:00:00",
+    "subject": "Dissertation questions",
+    "body": "How will you measure unnecessary retrieval? What is your stopping criterion? Please address both in the methodology."
+  },
+  {
+    "id": "EMAIL017",
+    "sender": "Events team",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T12:15:00",
+    "subject": "Workshop invitation",
+    "body": "Would you like to attend the workshop on 10 December from 14:30 to 16:00?"
+  },
+  {
+    "id": "EMAIL018",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-06T12:30:00",
+    "subject": "Urgent dataset issue",
+    "body": "Please fix the duplicate records by 8 December at noon; this blocks the team."
+  },
+  {
+    "id": "EMAIL019",
+    "sender": "Alex Morgan",
+    "recipient": "Landlord",
+    "date": "2026-12-05T12:45:00",
+    "subject": "Re: Boiler inspection",
+    "body": "I confirm access for 18 December at 09:00."
+  },
+  {
+    "id": "EMAIL020",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T13:00:00",
+    "subject": "Performance review preparation",
+    "body": "Bring examples of your recent work and previous feedback to the 17 December review."
+  },
+  {
+    "id": "EMAIL021",
+    "sender": "Course administrator",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-03T13:15:00",
+    "subject": "Coursework original deadline",
+    "body": "The data analysis coursework is due 11 December at 16:00."
+  },
+  {
+    "id": "EMAIL022",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-03T13:30:00",
+    "subject": "Original milestone",
+    "body": "The prototype milestone is planned for 14 December."
+  },
+  {
+    "id": "EMAIL023",
+    "sender": "Priya Shah",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T13:45:00",
+    "subject": "Reading suggestion",
+    "body": "Read a paper on retrieval evaluation before our next meeting."
+  },
+  {
+    "id": "EMAIL024",
+    "sender": "Library",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T14:00:00",
+    "subject": "Book due",
+    "body": "Your machine learning textbook is due back 16 December."
+  },
+  {
+    "id": "EMAIL025",
+    "sender": "Optician",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T14:15:00",
+    "subject": "Appointment confirmation",
+    "body": "Your appointment is confirmed for 16 December at 10:30."
+  },
+  {
+    "id": "EMAIL026",
+    "sender": "Dentist",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T14:30:00",
+    "subject": "Appointment reminder",
+    "body": "Your check-up is on 9 December at 09:00 at West Street Dental."
+  },
+  {
+    "id": "EMAIL027",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T14:45:00",
+    "subject": "Shift reminder",
+    "body": "Your regular Tuesday and Thursday shifts remain 09:00–13:00."
+  },
+  {
+    "id": "EMAIL028",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T15:00:00",
+    "subject": "Bug report",
+    "body": "The export function fails on empty results. Please investigate before the milestone."
+  },
+  {
+    "id": "EMAIL029",
+    "sender": "Alex Morgan",
+    "recipient": "Sam Reed",
+    "date": "2026-12-05T15:15:00",
+    "subject": "Dataset validation progress",
+    "body": "Initial checks are complete; duplicate removal is still outstanding."
+  },
+  {
+    "id": "EMAIL030",
+    "sender": "Colleague",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T15:30:00",
+    "subject": "Chart suggestion",
+    "body": "Use a bar chart for the baseline comparison."
+  },
+  {
+    "id": "EMAIL031",
+    "sender": "Travel insurer",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T15:45:00",
+    "subject": "Policy confirmation",
+    "body": "Your policy TR-902 is active for December."
+  },
+  {
+    "id": "EMAIL032",
+    "sender": "Family",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T16:00:00",
+    "subject": "Christmas plans",
+    "body": "Lunch is at noon on 25 December."
+  },
+  {
+    "id": "EMAIL033",
+    "sender": "Jamie",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T16:15:00",
+    "subject": "Climbing",
+    "body": "See you at the climbing centre Monday at 6pm."
+  },
+  {
+    "id": "EMAIL034",
+    "sender": "Sports centre",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T16:30:00",
+    "subject": "Membership renewal",
+    "body": "Your membership renews on 20 December for £25."
+  },
+  {
+    "id": "EMAIL035",
+    "sender": "Bank notifications",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T16:45:00",
+    "subject": "Statement available",
+    "body": "Your November statement is available. No action required."
+  },
+  {
+    "id": "EMAIL036",
+    "sender": "University IT",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T17:00:00",
+    "subject": "Maintenance",
+    "body": "Library printing will be unavailable on 12 December."
+  },
+  {
+    "id": "EMAIL037",
+    "sender": "Library",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T17:15:00",
+    "subject": "Opening hours",
+    "body": "The library closes at 18:00 on 24 December."
+  },
+  {
+    "id": "EMAIL038",
+    "sender": "Course administrator",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T17:30:00",
+    "subject": "Workshop materials",
+    "body": "Slides for the coursework workshop are available."
+  },
+  {
+    "id": "EMAIL039",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T17:45:00",
+    "subject": "Meeting notes shared",
+    "body": "The 4 December meeting notes are ready for review."
+  },
+  {
+    "id": "EMAIL040",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T18:00:00",
+    "subject": "Previous feedback",
+    "body": "Your validation work was thorough. Improve documentation and communicate blockers earlier."
+  },
+  {
+    "id": "EMAIL041",
+    "sender": "Recruitment team",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T18:15:00",
+    "subject": "Interview format",
+    "body": "The interview includes technical questions and a project discussion."
+  },
+  {
+    "id": "EMAIL042",
+    "sender": "York hotel",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T18:30:00",
+    "subject": "Check-in details",
+    "body": "Check-in begins at 15:00. Breakfast is not included."
+  },
+  {
+    "id": "EMAIL043",
+    "sender": "Rail bookings",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T18:45:00",
+    "subject": "Leeds tickets",
+    "body": "Booking RL-2048: 24 December 10:00 outbound, 27 December 16:00 return."
+  },
+  {
+    "id": "EMAIL044",
+    "sender": "Landlord",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T19:00:00",
+    "subject": "Rent reminder",
+    "body": "Rent is £650, due on the first of each month."
+  },
+  {
+    "id": "EMAIL045",
+    "sender": "University finance",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T19:15:00",
+    "subject": "Fee receipt",
+    "body": "Your December fee payment has been received."
+  },
+  {
+    "id": "EMAIL046",
+    "sender": "Colleague",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T19:30:00",
+    "subject": "Lunch invitation",
+    "body": "Would you like lunch on 11 December at 12:00?"
+  },
+  {
+    "id": "EMAIL047",
+    "sender": "Alex Morgan",
+    "recipient": "Colleague",
+    "date": "2026-12-05T19:45:00",
+    "subject": "Re: Lunch invitation",
+    "body": "Thanks, but I need to finish the dataset summary."
+  },
+  {
+    "id": "EMAIL048",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T20:00:00",
+    "subject": "Repository update",
+    "body": "The README now contains setup instructions."
+  },
+  {
+    "id": "EMAIL049",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T20:15:00",
+    "subject": "Lab access",
+    "body": "The lab is closed on 25 December."
+  },
+  {
+    "id": "EMAIL050",
+    "sender": "Course administrator",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T20:30:00",
+    "subject": "Submission instructions",
+    "body": "Submit a PDF and source code archive through the coursework portal."
+  },
+  {
+    "id": "EMAIL051",
+    "sender": "Priya Shah",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T20:45:00",
+    "subject": "Meeting room",
+    "body": "Room 312 is reserved for our December meetings."
+  },
+  {
+    "id": "EMAIL052",
+    "sender": "Library",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T21:00:00",
+    "subject": "Reservation ready",
+    "body": "Your reserved book is available until 10 December."
+  },
+  {
+    "id": "EMAIL053",
+    "sender": "Jamie",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T21:15:00",
+    "subject": "Shopping list",
+    "body": "Please pick up milk and pasta."
+  },
+  {
+    "id": "EMAIL054",
+    "sender": "Sports centre",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T21:30:00",
+    "subject": "Class cancellation",
+    "body": "Saturday yoga has been cancelled."
+  },
+  {
+    "id": "EMAIL055",
+    "sender": "Travel insurer",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T21:45:00",
+    "subject": "Claims guidance",
+    "body": "Keep receipts if you need to make a claim."
+  },
+  {
+    "id": "EMAIL056",
+    "sender": "Project lead",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T22:00:00",
+    "subject": "Testing reminder",
+    "body": "Record the model version and test configuration."
+  },
+  {
+    "id": "EMAIL057",
+    "sender": "Sam Reed",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T22:15:00",
+    "subject": "Holiday arrangements",
+    "body": "Please request leave before 15 December."
+  },
+  {
+    "id": "EMAIL058",
+    "sender": "University careers",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T22:30:00",
+    "subject": "CV workshop",
+    "body": "A CV workshop takes place on 18 December at 13:00."
+  },
+  {
+    "id": "EMAIL059",
+    "sender": "Colleague",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T22:45:00",
+    "subject": "Thanks",
+    "body": "Thanks for reviewing my slides."
+  },
+  {
+    "id": "EMAIL060",
+    "sender": "University IT",
+    "recipient": "Alex Morgan",
+    "date": "2026-12-05T23:00:00",
+    "subject": "Password reminder",
+    "body": "Your password expires in January."
+  }
+]
